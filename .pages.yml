@@ -1,0 +1,72 @@
+# Pages CMS configuration for the existing Jekyll / Chirpy blog.
+# Posts and media remain in their original locations.
+media:
+  input: assets/img/posts
+  output: /assets/img/posts
+
+content:
+  - name: posts
+    label: 게시글
+    type: collection
+    path: _posts
+    filename:
+      template: "{year}-{month}-{day}-{primary}.md"
+      field: create
+    subfolders: false
+    view:
+      primary: title
+      fields: [title, date, categories]
+      sort: [date, title]
+      search: [title, tags, categories]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: 제목
+        type: string
+        required: true
+      - name: date
+        label: 작성 일시
+        type: date
+        required: true
+        options:
+          time: true
+          format: "yyyy-MM-dd HH:mm:ss xx"
+      - name: categories
+        label: 카테고리
+        type: string
+        list: true
+      - name: tags
+        label: 태그
+        type: string
+        list: true
+      - name: description
+        label: 게시글 요약
+        type: text
+      - name: image
+        label: 대표 이미지
+        type: object
+        fields:
+          - name: path
+            label: 이미지
+            type: image
+          - name: alt
+            label: 이미지 대체 텍스트
+            type: string
+      - name: published
+        label: 공개 여부
+        description: 끄면 Jekyll에서 게시글을 공개하지 않습니다.
+        type: boolean
+        default: true
+      - name: body
+        label: 본문
+        type: rich-text
+        options:
+          preserve:
+            - { start: "{{", end: "}}" }
+            - { start: "{%", end: "%}" }
+
+settings:
+  content:
+    merge: true
