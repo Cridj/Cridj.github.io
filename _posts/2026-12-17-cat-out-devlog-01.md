@@ -1,9 +1,9 @@
 ---
-title: "[초안] Cat Out! 개발일지 #1"
+title: 'Cat Out! 개발일지 #1'
 date: 2026-12-17 14:00:00 +0900
-categories: [개발일지]
+categories:
+- 개발일지
 tags: []
-description: ""
 image:
   path: /assets/img/posts/cat-out-devlog-01/cover-concept.png
   alt: Cat Out!의 생쥐와 고양이를 담은 메인 화면 시안
