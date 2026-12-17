@@ -17,6 +17,8 @@ image:
 
 각설하고 이번에 만드는 Cat Out!은 사람의 집에서 생쥐 군락을 키우는 3D 생존 경영 게임이다. 대충 집주인이 장기 여행을 가서 빈 집에 쥐들이 찾아와서 군락을 일군다는 스토리다.
 
+![생쥐들이 처음 도착하는 보금자리](/assets/img/posts/cat-out-devlog-01/first-settlement.png)
+
 
 
 사람한테는 그냥 방 하나인데 생쥐들한테는 엄청나게 넓은 공간이다. 장난감이나 가구에서 나무를 모으고, 치즈를 발견하면 식량을 가져온다. 이런 식으로 평범한 물건을 생쥐 입장에서 써보면 재밌겠다 싶었다.
@@ -43,9 +45,26 @@ image:
 
 생쥐들은 이제 고양이를 피해 집안 곳곳의 자원을 수집하는 메커니즘을 가지고 있는데 위협을 무릎쓴 채로 계속 일할 순 없는 노릇이기에 은신처라는 특별한 시스템을 넣어보았다. 은신처는 이제 고양이가 접근하면 생쥐들이 숨는 임시 거처라고 보면 된다.
 
+![고양이를 피해 숨는 생쥐들](/assets/img/posts/cat-out-devlog-01/hide-from-cat.gif)
+
 막상 은신처를 넣었을 때는 쥐들이 입구에서 서로 비비느라 제대로 못 숨는 문제가 있었다. 고양이한테 쫓기는데 입구에서 계속 제자리걸음을 하고 있으니 내가 원했던 장면이 아니었다. 이건 은신처마다 자리를 예약하고 입구를 지나가는 방식을 고치면서 하나씩 확인했다.
 
+![식량을 채집해 옮기는 생쥐](/assets/img/posts/cat-out-devlog-01/food-harvest-and-haul.gif)
+
 그렇게 모은 자원으로 집과 각종 건물을 짓고, 새로 찾아온 생쥐를 받아들이면 할 수 있는 일이 늘어난다. 그냥 주민 숫자만 올라가는 것보다 각자 쉴 곳이 있고, 배가 고프면 밥을 먹으러 가고, 일터에서 돌아오는 모습이 보였으면 했다.
+
+![생쥐들이 집을 짓는 장면](/assets/img/posts/cat-out-devlog-01/house-construction.gif)
+
+![배급소를 이용하는 생쥐들](/assets/img/posts/cat-out-devlog-01/ration-station.gif)
+
+![쥐구멍으로 찾아온 이주민을 확인하는 화면](/assets/img/posts/cat-out-devlog-01/immigrant-arrival.gif)
+
+<video controls preload="metadata" playsinline width="100%" aria-label="개발 중 촬영한 생쥐 군락의 생활 영상, 소리 없음">
+  <source src="/assets/img/posts/cat-out-devlog-01/colony-life.mp4" type="video/mp4">
+  이 브라우저에서는 영상을 재생할 수 없습니다. <a href="/assets/img/posts/cat-out-devlog-01/colony-life.mp4">군락 생활 영상 보기</a>
+</video>
+
+*개발 중 촬영한 생활 장면. 영상에는 소리가 없다.*
 
 
 
@@ -57,11 +76,17 @@ image:
 
 그리고 우리 게임의 장기 목표는 이 집 전체를 점거하는 것인데 맨 처음에 시작하는 벽속 공간에서 계속 머무르면 금방 좁아진다. 그래서 쥐들이 쥐구멍을 뚫는다는 습성이 있다는 것에서 착안하여 드릴로 벽에 구멍을 뚫고 다른 공간으로 나가는 것도 만들어봤다. 사람한테는 방을 하나 건너가는 일이지만 생쥐들한테는 새로운 자원과 위험이 있는 곳을 개척하는 셈이다.
 
+![벽에 구멍을 뚫는 장면](/assets/img/posts/cat-out-devlog-01/drilling.gif)
+
+![새로 뚫은 통로로 오가는 장면](/assets/img/posts/cat-out-devlog-01/new-passage.gif)
+
 
 
 
 
 영역을 넓히면 고양이뿐 아니라 식량을 노리는 개미도 상대해야 하도록 습격 시스템을 추가했다. 처음에는 피하기 바쁘겠지만 군락이 커지고 발전하고 나서 위험요소가 없으면 금방 지루해질게 분명하기 때문에 플레이어에게 시련?을 주는 시스템으로 생각했다. 그렇다고 습격 때마다 손이 너무 많이 가면 경영하는 재미가 줄어들 것 같아서 이 부분은 계속 고민 중이다.
+
+![생쥐들이 장갑차를 제작하는 개발 중 장면](/assets/img/posts/cat-out-devlog-01/vehicle-assembly.gif)
 
 
 
