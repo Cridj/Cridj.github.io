@@ -92,4 +92,3 @@ image:
 
 지금도 기획이랑 구현이 같이 바뀌고 있어서 여기 나온 게 전부 최종 모습은 아닌데 다음 글부터는 만들면서 실제로 뭐가 문제였고 어떻게 고쳤는지 하나씩 적어보려고 한다. 특히 고양이한테 쫓기는 장면을 살리려다 은신처 구현에서 꽤 오래 헤맸다.
 
-[다음: 고양이 AI와 은신처](/posts/cat-out-devlog-02-cat-ai/) · [주민과 물류](/posts/cat-out-devlog-03-residents/) · [최적화](/posts/cat-out-devlog-04-optimization/)

@@ -1,4 +1,5 @@
 ---
+published: false
 title: "[초안] Cat Out! 개발일지 #2 - 고양이 AI와 은신처"
 date: 2026-12-17 14:05:00 +0900
 categories: [개발일지]

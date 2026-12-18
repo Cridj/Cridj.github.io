@@ -1,4 +1,5 @@
 ---
+published: false
 title: "[초안] Cat Out! 개발일지 #4 - 많아진 주민과 개미, 최적화하기"
 date: 2026-12-17 14:15:00 +0900
 categories: [개발일지]

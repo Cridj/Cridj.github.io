@@ -1,4 +1,5 @@
 ---
+published: false
 title: "[초안] Cat Out! 개발일지 #3 - 생쥐들은 어떻게 일하고 물건을 옮길까"
 date: 2026-12-17 14:10:00 +0900
 categories: [개발일지]
